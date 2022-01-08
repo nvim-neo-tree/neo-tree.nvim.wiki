@@ -33,3 +33,26 @@ Sometimes you may want to add a filter and leave that way because the filter cap
         }
       })
 ```
+
+### Custom Callback after Rename
+If you want to take some custom action after a file has been renamed, you can override the built-in `rename` command in your config and add your code to the callback provided for that action. The most obvious use for this would be to cleanup references to that file within your project.
+
+```lua
+      require("neo-tree").setup({
+        filesystem = {
+          commands = {
+            rename = function(state)
+              local cc = require("neo-tree.sources.common.commands")
+              local fs = require("neo-tree.sources.filesystem")
+              cc.rename(state, function(original_path, new_path)
+                -- This is where you would do something like fix references to the file
+                -- with an LSP server.
+                -- <YOUR CODE HERE>
+                print("MY CUSTOM CODE: Renamed " .. original_path .. " to " .. new_path)
+                -- Don't forget to call fs.refresh() after you're done.
+                fs.refresh()
+              end)
+            end
+          },
+      })
+```
