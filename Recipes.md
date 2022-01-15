@@ -56,3 +56,25 @@ If you want to take some custom action after a file has been renamed, you can ov
           },
       })
 ```
+
+## Events
+
+### Auto Close on Open File
+
+This example uses the `file_open` event to close the Neo-tree window when a file is opened. This applies to all windows and all sources at once.
+
+```lua
+      require("neo-tree").setup({
+        event_handlers = {
+
+          {
+            event = "file_opened",
+            handler = function(file_path)
+              --auto close
+              require("neo-tree").close_all()
+            end
+          },
+
+        }
+      })
+```
