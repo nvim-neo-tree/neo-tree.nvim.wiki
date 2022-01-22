@@ -89,7 +89,7 @@ This example adds the index number of a file that has been marked with [Harpoon]
            file = {
              {"icon"},
              {"name", use_git_status_colors = true},
-             {"harpoon_index"}, --> This is what actually adds the component in where 
+             {"harpoon_index"}, --> This is what actually adds the component in where you want it
              {"diagnostics"},
              {"git_status", highlight = "NeoTreeDimText"},
            }
