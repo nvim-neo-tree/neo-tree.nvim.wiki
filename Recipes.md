@@ -63,6 +63,8 @@ Components are the blocks of text that get rendered for an item in the tree. Bui
 
 ### Harpoon Index
 
+![Neo-tree with harpoon index](https://github.com/nvim-neo-tree/resources/raw/main/images/Neo-tree-harpoon-component.png)
+
 This example adds the index number of a file that has been marked with [Harpoon](https://github.com/ThePrimeagen/harpoon):
 
 ```lua
