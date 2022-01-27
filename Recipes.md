@@ -34,28 +34,6 @@ Sometimes you may want to add a filter and leave that way because the filter cap
       })
 ```
 
-### Custom Callback after Rename
-If you want to take some custom action after a file has been renamed, you can override the built-in `rename` command in your config and add your code to the callback provided for that action. The most obvious use for this would be to cleanup references to that file within your project.
-
-```lua
-      require("neo-tree").setup({
-        filesystem = {
-          commands = {
-            rename = function(state)
-              local cc = require("neo-tree.sources.common.commands")
-              local fs = require("neo-tree.sources.filesystem")
-              cc.rename(state, function(original_path, new_path)
-                -- This is where you would do something like fix references to the file
-                -- with an LSP server.
-                -- <YOUR CODE HERE>
-                print("MY CUSTOM CODE: Renamed " .. original_path .. " to " .. new_path)
-                -- Don't forget to call fs.refresh() after you're done.
-                fs.refresh()
-              end)
-            end
-          },
-      })
-```
 
 ## Components
 
@@ -119,6 +97,49 @@ This example uses the `file_open` event to close the Neo-tree window when a file
 
         }
       })
+```
+
+### Clear Search after Opening File
+
+If you want to use the search feature as a fuzzy finder rather than a sticky filter, you may want to clear the search as soon as a file is chosen. One way to handle that was shown above with a custom command, but you could also handle that in a more universal way by handling the "file_opened" event:
+
+```lua
+      require("neo-tree").setup({
+        event_handlers = {
+
+          {
+            event = "file_opened",
+            handler = function(file_path)
+              require("neo-tree.sources.filesystem").reset_search()
+            end
+          },
+
+        }
+      })
+```
+
+### Handle Rename or Move File Event
+If you want to take some custom action after a file has been renamed, you can handle the `"file_renamed"` in your config and add your code to the handler. The most obvious use for this would be to cleanup references to that file within your project.
+
+```lua
+require("neo-tree").setup({
+  events = {
+    {
+      event = "file_renamed",
+      handler = function(args)
+        -- fix references to file
+        print(args.source, " renamed to ", args.destination)
+      end
+    },
+    {
+      event = "file_moved",
+      handler = function(args)
+        -- fix references to file
+        print(args.source, " moved to ", args.destination)
+      end
+    },
+  }
+})
 ```
 
 ### Custom Window Chooser for File Open commands
