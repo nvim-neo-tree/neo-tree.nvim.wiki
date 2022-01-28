@@ -1,0 +1,3 @@
+This page is for smaller "tips and tricks" that users want to share with others. This is where to put information that, while technically documented, you feel is not obvious and should be highlighted for others to find.
+
+...Your tips here...
