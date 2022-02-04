@@ -39,6 +39,47 @@ Sometimes you may want to add a filter and leave that way because the filter cap
 
 Components are the blocks of text that get rendered for an item in the tree. Built-in components include things like "icon", "name", or "git_status". Adding a custom component involves two steps: defining a function to implement that component, and then using that component in a renderer.
 
+### Custom Icons
+
+If you want to override any built-in component, just add a component in your config with the same name. The example below is copied from the default icon component, which you can override to add your own special handling. 
+
+If you want to add custom icons based on a file or directory name, you can access a node's name with `node.name`, and the full path with `node.get_id()` or `node.path`.
+
+```lua
+      require("neo-tree").setup({
+        filesystem = {
+          components = {
+            icon = function(config, node, state)
+              local icon = config.default or " "
+              local padding = config.padding or " "
+              local highlight = config.highlight or highlights.FILE_ICON
+
+              if node.type == "directory" then
+                highlight = highlights.DIRECTORY_ICON
+                if node:is_expanded() then
+                  icon = config.folder_open or "-"
+                else
+                  icon = config.folder_closed or "+"
+                end
+              elseif node.type == "file" then
+                local success, web_devicons = pcall(require, "nvim-web-devicons")
+                if success then
+                  local devicon, hl = web_devicons.get_icon(node.name, node.ext)
+                  icon = devicon or icon
+                  highlight = hl or highlight
+                end
+              end
+
+              return {
+                text = icon .. padding,
+                highlight = highlight,
+              }
+            end,
+      })
+
+```
+
+
 ### Harpoon Index
 
 ![Neo-tree with harpoon index](https://github.com/nvim-neo-tree/resources/raw/main/images/Neo-tree-harpoon-component.png)
