@@ -46,6 +46,8 @@ If you want to override any built-in component, just add a component in your con
 If you want to add custom icons based on a file or directory name, you can access a node's name with `node.name`, and the full path with `node.get_id()` or `node.path`.
 
 ```lua
+      local highlights = require("neo-tree.ui.highlights")
+
       require("neo-tree").setup({
         filesystem = {
           components = {
