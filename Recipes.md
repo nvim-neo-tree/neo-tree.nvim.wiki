@@ -26,7 +26,7 @@ Sometimes you may want to add a filter and leave that way because the filter cap
                 cmds.open(state)
                 cmds.clear_filter(state)
                 -- reveal the selected file without focusing the tree
-                require("neo-tree.sources.filesystem").navigate(state.path, file_path)
+                require("neo-tree.sources.filesystem").navigate(state, state.path, file_path)
               end
             end,
           }
@@ -144,6 +144,8 @@ This example uses the `file_open` event to close the Neo-tree window when a file
 
 ### Clear Search after Opening File
 
+**NOTE:** This is no longer necessary as of v1.28. You can now use the `"fuzzy_finder"` command instead, which will clear the search after a file is opened.
+
 If you want to use the search feature as a fuzzy finder rather than a sticky filter, you may want to clear the search as soon as a file is chosen. One way to handle that was shown above with a custom command, but you could also handle that in a more universal way by handling the "file_opened" event:
 
 ```lua
@@ -153,7 +155,7 @@ If you want to use the search feature as a fuzzy finder rather than a sticky fil
           {
             event = "file_opened",
             handler = function(file_path)
-              require("neo-tree.sources.filesystem").reset_search()
+              require("neo-tree.sources.filesystem").reset_search(state)
             end
           },
 
