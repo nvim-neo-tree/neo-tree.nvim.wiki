@@ -6,7 +6,7 @@ This is a place to share configuration recipes for functionality that others may
 
 ### Open with System Viewer
 
-Thanks to @wavded for this recipe! This command will allow you to open a file or directory using the OS default viewer. This example is for macOS, but you should be able to adapt it to another OS easily:
+Thanks to [@wavded](https://github.com/wavded) for this recipe! This command will allow you to open a file or directory using the OS default viewer. This example is for macOS, but you should be able to adapt it to another OS easily:
 
 ```lua
 require("neo-tree").setup({
