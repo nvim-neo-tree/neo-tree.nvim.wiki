@@ -4,6 +4,30 @@ This is a place to share configuration recipes for functionality that others may
 
 ## Commands ##
 
+### Open with System Viewer
+
+Thanks to @wavded for this recipe! This command will allow you to open a file or directory using the OS default viewer. This example is for macOS, but you should be able to adapt it to another OS easily:
+
+```lua
+require("neo-tree").setup({
+  filesystem = {
+    window = {
+      mappings = {
+        ["o"] = "system_open",
+      },
+    },
+    commands = {
+      system_open = function(state)
+        local node = state.tree:get_node()
+        local path = node:get_id()
+        -- macOs specific -- open file in default application in the background
+        vim.api.nvim_command("silent !open -g " .. path)
+      end,
+    },
+  },
+})
+``` 
+
 ### Open and Clear Search ###
 Sometimes you may want to add a filter and leave that way because the filter captures the files you want to work on now. Other times you may just be using the filter as a quick way to find a file you want to open. In the latter case, you may want to clear the search when you open that file. This custom command offers that choice:
 
