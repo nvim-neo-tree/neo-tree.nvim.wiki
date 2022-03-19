@@ -2,6 +2,8 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+NOTE: This is currently in "Release Candidate" status right now. The current default branch is still "v1.x". To try out 2.0, change your config to use the "v.2x" branch instead.
+
 ## 2.0
 
 ### Breaking Changes
