@@ -40,3 +40,4 @@ NOTE: This is currently in "Release Candidate" status right now. The current def
   * Added `hide_by_name` and `never_show` options to `filtered_items`
   * Added ability to toggle visibility of "filtered" items but show them in a different highlight group (grey by default)
 * `NeoTreeDirectoryName` and `NeoTreeDirectoryIcon` highlight groups now link to `Directory` by default
+* `"fuzzy_finder"` search will now auto select th efirst file in the search results.
