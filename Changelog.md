@@ -32,7 +32,7 @@ This page will summarize the changes between versions, starting with 2.0.
 * Added new git_status icons
 * Allow `window` options, including mappings, to be defined at globally at the root level of the config
 * Allow `renderers` to be defined globally at the root level of the config.
-* `filesystem.find_args` can now be defined as a mapping of cmd = { args, to, pass }, to ensure the right format is used for the command available on your current system. The old style of sing a simple array is also acceptable.
+* `filesystem.find_args` can now be defined as a mapping of cmd = { args, to, pass }, to ensure the right format is used for the command available on your current system. The old style of a simple array is also acceptable.
 * Changed `use_libuv_file_watcher` default to `true`
 * Improved `filesystem.filtered_items` config to clarify the options.
   * Added `hide_by_name` and `never_show` options to `filtered_items`
