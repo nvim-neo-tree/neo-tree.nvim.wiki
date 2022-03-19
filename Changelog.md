@@ -21,6 +21,8 @@ This page will summarize the changes between versions, starting with 2.0.
   * The `window.position="split"` options has been changed to `window.position="current"`
   * `:NeoTreeShowInSplit` becomes `:Neotree show current`
 * All lua methods in the `neo-tree` module for opening the tree have been deprecated, use the `:Neotree` command or `neo-tree.command.execute()` instead.
+* `neo-tree.utils.table_copy` has been deprecated, use `vim.deepcopy` instead
+* `neo-tree.utils.table_merge` has been deprecated, use `vim.tbl_deep_extend("force", base_table, override_table)` instead
 * Other methods may have been deprecated, please check the source for the method(s) you are using.
 
 
