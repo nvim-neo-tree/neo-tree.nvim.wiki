@@ -30,6 +30,7 @@ NOTE: This is currently in "Release Candidate" status right now. The current def
 
 ### New Features
 
+* Added file nesting feature, allows to group related files such as a `.ts` with it's compiled `.js`
 * Added new `:Neotree` command which supersedes all of the prior commands with a single flexible cli style interface
 * Added new git_status icons
 * Allow `window` options, including mappings, to be defined at globally at the root level of the config
