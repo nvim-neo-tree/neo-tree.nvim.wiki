@@ -2,6 +2,14 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.3
+
+### Bug Fixes
+
+- Respect `enable_git_status` option
+- Handle `dir` argument correctly in user command
+
+
 ## 2.2
 
 ### Bug Fixes
