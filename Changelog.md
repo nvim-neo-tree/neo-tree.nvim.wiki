@@ -16,7 +16,7 @@ This page will summarize the changes between versions, starting with 2.0.
 
 ## 2.1
 
-### Features
+### New Features
 
 - Add `"toggle_node"` command, mapped to space. This toggles both nested files and directories
 - The `"open"` command no longer expands nested files, it just opens them.
