@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.2
+
+### Bug Fixes
+
+- Handle changing cwd correctly during reveal
+
+### Other
+
+- Fix typos in README
+- Fix errors in help file related to copy/paste commands
+
+
 ## 2.1
 
 ### Features
