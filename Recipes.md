@@ -58,6 +58,28 @@ Sometimes you may want to add a filter and leave that way because the filter cap
       })
 ```
 
+### Run Command
+
+Similar to the '.' command in nvim-tree. Primes the ":" command with the full path of the chosen node.
+
+```lua
+require("neo-tree").setup({
+  filesystem = {
+    window = {
+      mappings = {
+        ["i"] = "run_command",
+      },
+    },
+    commands = {
+      run_command = function(state)
+        local node = state.tree:get_node()
+        local path = node:get_id()
+        vim.api.nvim_input(": " .. path .. "<Home>")
+      end,
+    },
+  },
+})
+``` 
 
 ## Components
 
