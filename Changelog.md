@@ -2,6 +2,16 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.4
+
+### Bug Fixes
+
+- Fix reveal_force_cwd when there is no change needed
+- Fix global mapped commands missing from buffers, remove mappings that don't apply to git_status
+- Fix "toggle_node" command to lazy load directories if needed
+- Stop swallowing global mappings starting with default mapped keys with "nowait" option
+
+
 ## 2.3
 
 ### Bug Fixes
