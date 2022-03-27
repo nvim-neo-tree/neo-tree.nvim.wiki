@@ -111,8 +111,8 @@ require("neo-tree").setup({
   filesystem = {
     window = {
       mappings = {
-        ["zf"] = "telescope_find",
-        ["zg"] = "telescope_grep",
+        ["tf"] = "telescope_find",
+        ["tg"] = "telescope_grep",
       },
     },
     commands = {
