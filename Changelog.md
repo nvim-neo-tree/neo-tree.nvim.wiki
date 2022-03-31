@@ -2,6 +2,24 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.5
+
+### New Features
+
+- Added `sort_case_insensitive` option
+- Support variable `last_indent_marker` width
+- Add new events for setting local options:
+  - `"neo_tree_buffer_enter"`
+  - `"neo_tree_buffer_leave"`
+  - `"neo_tree_popup_buffer_enter"`
+  - `"neo_tree_popup_buffer_leave"`
+
+### Bug Fixes
+
+- Suppress non-critical errors when opening file (e.g. E325)
+- Add ++nested to DirChanged event
+- Ignore git errors when checking ignored outside of a repo
+
 ## 2.4
 
 ### Bug Fixes
