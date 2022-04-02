@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.6
+
+### New Features
+
+- Add container component, which allows right aligning components and character fading for overflow
+- Add "open_tab" command
+- Add "modified" component to show which files have unsaved changes
+
+### Bug Fixes
+
+- Handle git-ignore properly for dot (hidden) files
+
+
 ## 2.5
 
 ### New Features
