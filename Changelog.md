@@ -2,6 +2,21 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.7
+
+### New Features
+
+- Add highlight groups:
+  - **NeoTreeStatusLine**:  StatusLine override in Neo-tree window.
+  - **NeoTreeStatusLineNC**:  StatusLineNC override in Neo-tree window.
+  - **NeoTreeVertSplit**: VertSplit override in Neo-tree window.
+
+### Bug Fixes
+
+- Update README Quickstart to move `filesystem` only mappings out of the global mapping config
+- Fix the `navigate_up` and `set_root` commands on the `buffers` source
+
+
 ## 2.6
 
 ### New Features
