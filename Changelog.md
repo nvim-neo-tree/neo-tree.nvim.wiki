@@ -2,6 +2,13 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.8
+
+### New Features
+
+- Add `resize_timer_interval` config option
+
+
 ## 2.7
 
 ### New Features
