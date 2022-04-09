@@ -2,6 +2,16 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.10
+
+### New Features
+
+- Various tweaks and optimizations to improve speed
+- Including reworked async filesystem scan
+- and opening sync from user commands to get the fastest response time
+- and reserving async loading for background refreshes
+
+
 ## 2.9
 
 ### New Features
