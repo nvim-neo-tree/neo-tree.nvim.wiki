@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.11
+
+### New Features
+
+- Add `mapping_options` config to set `map-arguments` like `nowait`
+- Add built-in "open_with_window_picker" command
+- Make `async_directory_scan` option take three way choice: "always", "never", or "auto"
+
+### Bug Fixes
+
+- Fix git status logic to show conflicts correctly
+
+
 ## 2.10
 
 ### New Features
