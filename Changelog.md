@@ -2,6 +2,14 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.12
+
+### New Features
+
+- Use native recursive delete for directories (`rm -Rf`)
+- Optimize resize timer to lower cpu usage
+
+
 ## 2.11
 
 ### New Features
