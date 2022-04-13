@@ -2,6 +2,23 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.13
+
+### New Features
+
+- Add `NeoTreeSignColumn` highlight group
+- Add `hide_by_pattern` option to `filesystem.filtered_items`
+
+### Bug Fixes
+
+- fix performance issues with check git ignored code
+- fix error with delete directory action on Windows
+
+### Other
+
+- Fix possessive "its" on the README
+
+
 ## 2.12
 
 ### New Features
