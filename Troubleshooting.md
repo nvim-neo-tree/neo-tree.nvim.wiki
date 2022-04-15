@@ -11,7 +11,7 @@ Neo-tree has logging, but by default it does not write to a file and all events 
 
 After `log_to_file` has been enabled, you can view that log file with this command:
 ```
-:NeoTreeLogs
+:lua require("neo-tree").show_logs()
 ```
 Which will open the log file in a new tab.
 
