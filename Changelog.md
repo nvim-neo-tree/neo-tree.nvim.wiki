@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.14
+
+### Bug Fixes
+
+- Fix many path related issues on Windows, including:
+  - git ignored
+  - navigate up command
+  - nested file issues
+  - diagnostic icons for folders
+- Fix refresh after adding file with open nested files
+
+
 ## 2.13
 
 ### New Features
