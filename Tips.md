@@ -11,6 +11,22 @@ This page is for smaller "tips and tricks" that users want to share with others.
 end,
 ```
 
+Alternative version by [@nyngwang](https://github.com/nyngwang):
+
+```lua
+['<tab>'] = function (state)
+  local node = state.tree:get_node()
+  if require("neo-tree.utils").is_expandable(node) then
+    state.commands["toggle_node"](state)
+  else
+    state.commands['open'](state)
+    vim.cmd('Neotree reveal')                  
+  end
+end,
+```
+
+Read comment here: https://github.com/nvim-neo-tree/neo-tree.nvim/discussions/249#discussioncomment-2585963
+
 ## Navigation with HJKL
 
 [Discussion #163](https://github.com/nvim-neo-tree/neo-tree.nvim/discussions/163) answered by [@bennypowers](https://github.com/bennypowers)
