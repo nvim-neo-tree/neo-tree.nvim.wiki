@@ -2,6 +2,21 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.15
+
+### New Features
+
+- Add `enable_character_fade` option to `container` component
+- Add support for hidden files on Windows
+- Make `nowait` the default setting for the all mappings except for `<space>`
+- Allow clearing default mappings with `use_default_mappings = false`
+
+### Bug Fixes
+
+- Skip git warnings when parsing status
+- Reset faded highlights on color scheme change
+
+
 ## 2.14
 
 ### Bug Fixes
