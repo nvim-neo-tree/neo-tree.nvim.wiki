@@ -2,6 +2,17 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.16
+
+### New Features
+
+- Add commands to open splits with window picker
+
+### Bug Fixes
+
+- Prevent duplicate [No Name] buffers on netrw hijack
+
+
 ## 2.15
 
 ### New Features
