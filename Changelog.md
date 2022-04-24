@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.17
+
+### New Features
+
+- Update file names of open buffers when a file or directory is renamed in the tree
+- Auto focus newly created nodes
+- Support visual selection for `delete`, `cut_to_clipboard`, and `copy_to_clipboard` commands
+
+### Bug Fixes
+- Support splitting a neo-tree window opened in "current" position, this now creates a new tree instead of letting the buffer be shown in two places.
+
+
 ## 2.16
 
 ### New Features
