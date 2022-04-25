@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.18
+
+### New Features
+
+- Added help menu, shown with `?` by default
+- Added ability to pass config to commands in mappings
+- Added `config.show_path` option to `add` and `add_directory` commands, which can be one of:
+  - "none", the default value
+  - "absolute", shows full path of the folder you are adding a node to
+  - "relative", shows the path relative to Neo-tree's current root 
+
+
 ## 2.17
 
 ### New Features
