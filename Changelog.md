@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.19
+
+### New Features
+
+- Added options to display the number of hidden items in folders
+- If the root folder has nothing but hidden items, that message will be displayed regardless of what that setting is
+
+### Bug Fixes
+
+- Adding a node ending with `/` once again creates a directory as it should (recent regression)
+- Correctly handle `hijack_netrw_behavior = "disabled"`
+
+
 ## 2.18
 
 ### New Features
