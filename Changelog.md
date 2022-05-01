@@ -2,6 +2,24 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.20
+
+### New Features
+
+- Respond to Fugitive's "FugitiveChanged" autocmd to refresh git status as you issue Fugitive commands
+- Open with window picker commands will now toggle directories like the normal open command
+- Add "NeoTreeWinSeparator" highlight
+- Show terminals in "buffers" source
+- Add `group_empty_dirs` option, default ton true for "buffers" and false for "filesystem"
+- Improve efficiency of modified file markers [+]
+- Cancel long running git status update when vim closes
+
+### Bug Fixes
+
+- Respect `bind_to_cwd = false` during refreshes
+- Reduce unnecessary background refreshes with more precise event handling
+
+
 ## 2.19
 
 ### New Features
