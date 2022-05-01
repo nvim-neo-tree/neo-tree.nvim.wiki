@@ -10,7 +10,7 @@ This page will summarize the changes between versions, starting with 2.0.
 - Open with window picker commands will now toggle directories like the normal open command
 - Add "NeoTreeWinSeparator" highlight
 - Show terminals in "buffers" source
-- Add `group_empty_dirs` option, default ton true for "buffers" and false for "filesystem"
+- Add `group_empty_dirs` option, default to true for "buffers" and false for "filesystem"
 - Improve efficiency of modified file markers [+]
 - Cancel long running git status update when vim closes
 
