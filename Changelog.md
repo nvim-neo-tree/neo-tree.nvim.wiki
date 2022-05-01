@@ -2,6 +2,21 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.21
+
+### New Features
+
+- add `enable_refresh_on_write` option to disable auto refresh
+
+### Bug Fixes
+
+- Fix "invalid buffer id" error introduced in the prior release
+
+### Other Changes
+
+- Refactored git status async code, it's possible the execution time can be altered by the change
+
+
 ## 2.20
 
 ### New Features
