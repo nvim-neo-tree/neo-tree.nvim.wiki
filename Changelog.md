@@ -2,6 +2,24 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.22
+
+### New Features
+
+- Optimize git status processing for large repos
+- Respect git's `status:showUntrackedFiles = no` option
+- Use `vim.notify` for log messages
+- Add `[g` `]g` mappings to jump to next/previous git modified file
+- Add `NeoTreeGitStaged` and `NeoTreeGitUnstaged` highlight groups
+- Force showing hidden file if it is the target of a "reveal" action
+
+### Bug Fixes
+
+- Ensure `buflisted` is set when opening files
+- Prevent `Neotree current` windows from hijacking a Neotree sidebar
+- Allow backticks in git status commit messages
+
+
 ## 2.21
 
 ### New Features
