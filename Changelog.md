@@ -2,6 +2,14 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.23
+
+### Bug Fixes
+
+- Remove extra messge on rename
+- Make `focus_node` open folders to show node if needed, which fixes the `next_get_modified` command
+- `use_default_mappings = false` now only affects mappings instead of all window options
+
 ## 2.22
 
 ### New Features
