@@ -2,6 +2,23 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.24
+
+### New Features
+
+- Support absolute and relative paths in `copy` and `move` commands
+- Add config option for custom sorting
+
+### Bug Fixes
+
+- Support <c-w> mapping in input prompts
+- Don't try to close the last window when *toggle commands are issued
+
+### Other Changes
+
+- Refactor event queue backing array into linked list
+
+
 ## 2.23
 
 ### Bug Fixes
