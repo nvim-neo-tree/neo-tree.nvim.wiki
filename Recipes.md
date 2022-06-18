@@ -131,6 +131,52 @@ require("neo-tree").setup({
 })
 ```
 
+### Trash (macOS)
+
+Move the current item or all selections to the Trash bin and support "put back" feature.
+
+Requirement: `brew install trash`
+
+```lua
+-- Trash the target
+local function trash(state)
+  local tree = state.tree
+  local node = tree:get_node()
+  if node.type == "message" then
+    return
+  end
+  local _, name = utils.split_path(node.path)
+  local msg = string.format("Are you sure you want to trash '%s'?", name)
+  inputs.confirm(msg, function(confirmed)
+    if not confirmed then
+      return
+    end
+    vim.api.nvim_command("silent !trash -F " .. node.path)
+    cmds.refresh(state)
+  end)
+end
+
+-- Trash the selections (visual mode)
+local function trash_visual(state, selected_nodes)
+  local paths_to_trash = {}
+  for _, node in ipairs(selected_nodes) do
+    if node.type ~= 'message' then
+      table.insert(paths_to_trash, node.path)
+    end
+  end
+  local msg = "Are you sure you want to trash " .. #paths_to_trash .. " items?"
+  inputs.confirm(msg, function(confirmed)
+    if not confirmed then
+      return
+    end
+    for _, path in ipairs(paths_to_trash) do
+      vim.api.nvim_command("silent !trash -F " .. path)
+    end
+    cmds.refresh(state)
+  end)
+end
+```
+
 ## Components
 
 Components are the blocks of text that get rendered for an item in the tree. Built-in components include things like "icon", "name", or "git_status". Adding a custom component involves two steps: defining a function to implement that component, and then using that component in a renderer.
