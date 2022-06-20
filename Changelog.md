@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.25
+
+### New Features:
+
+- Show hidden count by default
+
+### Bug Fixes:
+
+- Don't use `WinSeparator` highlight group on Neovim version < 7.0
+- Normalize user mappings at global level 
+
+
 ## 2.24
 
 ### New Features
