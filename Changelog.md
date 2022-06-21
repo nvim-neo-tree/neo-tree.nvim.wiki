@@ -2,6 +2,13 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.26
+
+### Bug Fixes
+
+- Fix version check for WinSeparator highlight
+
+
 ## 2.25
 
 ### New Features:
