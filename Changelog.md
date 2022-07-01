@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.27
+
+### New Features
+
+- Use terminal title as name in buffers list
+- Support multiple filetypes per ext in nesting
+
+### Bug Fixes
+
+- Force disable colorcolumn in neo-tree windows
+- Handle `reveal` flag in buffer and git status sources
+
+
 ## 2.26
 
 ### Bug Fixes
