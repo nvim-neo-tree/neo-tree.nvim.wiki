@@ -2,6 +2,16 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.28
+
+### New Features
+
+- Add options to change what cwd is bound to, see `:h neo-tree-cwd`
+- Add `expand_all_nodes` command, not mapped by default
+- Add `fuzzy_finder_directory` command, mapped to `D`
+- Add `hide_root_node` option
+
+
 ## 2.27
 
 ### New Features
