@@ -2,6 +2,22 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.29
+
+### New Features
+
+- Add `hide_root_node` option
+- **Auto refresh on git status / branch changes!** Requires `use_libuv_file_watcher = true` 
+- Make `*_with_window_picker` commands also invoke event handlers 
+- Disable `signcolumn` in Neo-tree window by default 
+
+### Bug Fixes
+
+- Use `++nested` in WinEnter autocmd so that `close_if_last_window` raises `VimLeave` event
+- Display git ignored items properly
+- Fix double wide symbol clipping in some terminals 
+
+
 ## 2.28
 
 ### New Features
