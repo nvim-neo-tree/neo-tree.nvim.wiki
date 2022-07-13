@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.30
+
+### New Features
+
+- Add support for external sources
+
+### Bug Fixes
+
+- Fix for setting `use_got_status_colors = false` in global config
+- Fix incorrect window_picker tag in README
+
+
 ## 2.29
 
 ### New Features
