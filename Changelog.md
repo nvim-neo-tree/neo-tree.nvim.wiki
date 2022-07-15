@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.31
+
+### Bug Fixes
+
+- Remove extra space on right related to #408
+- Remove indent from root node if it is hidden
+
+### Other
+
+- Support default configs from external sources
+
+
 ## 2.30
 
 ### New Features
