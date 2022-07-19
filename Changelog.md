@@ -2,6 +2,14 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.32
+
+### New Features
+
+- Enable opening at top and bottom positions
+- Add `retain_hidden_root_indent` option
+
+
 ## 2.31
 
 ### Bug Fixes
