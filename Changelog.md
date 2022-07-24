@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.33
+
+### New Features
+
+- Optional source selector tabs for winbar or statusline
+- Support indent markers for messages (hidden items)
+
+### Bug Fixes
+
+- Do not hide root node of lazy loaded folder
+- Ensure dialogs are within editor on gui clients
+
+
 ## 2.32
 
 ### New Features
