@@ -2,6 +2,20 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.34
+
+### New Features
+
+- [ ] add `prev_source` / `next_source` commands mapped to `<` / `>`
+- [ ] new option `add_blank_line_at_top`
+
+### Bug Fixes
+
+- [ ] execute all git commands without shell
+- [ ] handle directories with only hidden items
+- [ ] remove a memory leak from fs_scan, there are still more leaks to find
+
+
 ## 2.33
 
 ### New Features
