@@ -2,6 +2,20 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.35
+
+### New Features
+
+- Allow setting `right_padding` on container in global config
+- Make floating windows resize on VimResize event
+- Add `always_show` option in `filesystem.filtered_items` config
+
+### Bug Fixes
+
+- Fix multiple memory leaks
+- Do not check git ignored if not filtering them and git status is not enabled
+
+
 ## 2.34
 
 ### New Features
