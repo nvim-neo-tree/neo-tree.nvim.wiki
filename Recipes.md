@@ -563,6 +563,48 @@ If you want to use the search feature as a fuzzy finder rather than a sticky fil
       })
 ```
 
+### Equalize Window Sizes on Neo-tree Open and Close
+
+This is a simple solution that will run `wincmd =` every time a Neo-tree window is opened or closed. This solves the problem discussed in issue #476 for simple layouts. This example also shows the usage of the `args` argument to ensure that the window is a left or right sidebar first, because this is not so much of an issue for a bottom window. 
+
+For more advanced scenarios that try to take into account the window layout before the window is opened or closed, there are corresponding `before` versions of these events.
+
+```lua
+require("neo-tree").setup({
+  events = {
+    --{
+    --  event = "neo_tree_window_before_open",
+    --  handler = function(args)
+    --    print("neo_tree_window_before_open", vim.inspect(args))
+    --  end
+    --},
+    {
+      event = "neo_tree_window_after_open",
+      handler = function(args)
+        if args.position == "left" or args.position == "right" then
+          vim.cmd("wincmd =")
+        end
+      end
+    },
+    --{
+    --  event = "neo_tree_window_before_close",
+    --  handler = function(args)
+    --    print("neo_tree_window_before_close", vim.inspect(args))
+    --  end
+    --},
+    {
+      event = "neo_tree_window_after_close",
+      handler = function(args)
+        if args.position == "left" or args.position == "right" then
+          vim.cmd("wincmd =")
+        end
+      end
+    }
+  }
+})
+```
+
+
 ### Handle Rename or Move File Event
 If you want to take some custom action after a file has been renamed, you can handle the `"file_renamed"` in your config and add your code to the handler. The most obvious use for this would be to cleanup references to that file within your project.
 
