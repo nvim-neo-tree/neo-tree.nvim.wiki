@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.36
+
+### New Features
+
+- Add Neo-tree window before/after open/close events
+- Restore focus to the last visited window when a focused Neo-tree window is closed
+
+### Bug Fixes
+
+- Only allow `delete` on files and directories
+
+
 ## 2.35
 
 ### New Features
