@@ -2,6 +2,20 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.37
+
+### New Features
+
+- Add path support to `hide_by_pattern`
+- Add `right_padding` option to name component
+- Consider signcol and linenr when right aligning symbols
+- Add documentation for source selector
+
+### Bug Fixes
+
+- Specify git commands as lists instead of strings, fixes windows quoting problems
+
+
 ## 2.36
 
 ### New Features
