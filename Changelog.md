@@ -2,6 +2,18 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.38
+
+### New Features
+
+- Soft release of "preview" mode commands, not yet complete or mapped by default.
+
+### Bug Fixes
+
+- Use `pcall` when closing window that might have been closed already, fixes `float toggle` commands
+- Fire `"neo-tree-buffer-leave"` when switching to a different neo-tree window
+
+
 ## 2.37
 
 ### New Features
