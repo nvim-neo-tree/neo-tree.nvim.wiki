@@ -2,6 +2,23 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.39
+
+### New Features
+
+- Set default mapping for preview mode
+- Add `use_float` option for preview mode
+- Do not notify log level when it is set
+- Add diagnostic component config options to override symbols and highlights
+- Add `"drop"` and `"tab_drop"` commands
+
+### Bug Fixes
+
+- Do not show staged icon when git status is unknown
+- Fix pluralization in "hidden items" hints
+- Set a better default for NC popup titlebar style
+
+
 ## 2.38
 
 ### New Features
