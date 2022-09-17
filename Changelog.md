@@ -2,6 +2,19 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.40
+
+### Bug Fixes
+
+- Fail gracefully when preview toggle attempted when position=current
+- Fix for "preview window freezes when opening new folder"
+- Fix regression on git status staged markers
+
+### Other Changes
+
+- Improve documentation for mappings
+
+
 ## 2.39
 
 ### New Features
