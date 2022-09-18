@@ -2,6 +2,15 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.41
+
+### New Features
+
+- Allow git commands to be used from all sources
+- Add `never_show_by_pattern` option
+- Ignore null-ls temp files in file watcher events
+
+
 ## 2.40
 
 ### Bug Fixes
