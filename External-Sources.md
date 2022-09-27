@@ -1,4 +1,4 @@
-External sources can be added by first installing the plugin, then referencing it in your config. Each source will ahve it's own setup instructions on its project page. Below is a listing of known external sources.
+External sources can be added by first installing the plugin, then referencing it in your config. Each source will have it's own setup instructions on its project page. Below is a listing of known external sources.
 
 
 [zk](https://github.com/prncss-xyz/neo-tree-zk.nvim): navigate folder-sorted queries from [zk-nvim](https://github.com/mickael-menu/zk-nvim).
