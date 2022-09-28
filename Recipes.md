@@ -572,7 +572,7 @@ For more advanced scenarios that try to take into account the window layout befo
 
 ```lua
 require("neo-tree").setup({
-  events = {
+  event_handlers = {
     --{
     --  event = "neo_tree_window_before_open",
     --  handler = function(args)
