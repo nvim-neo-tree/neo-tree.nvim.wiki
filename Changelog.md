@@ -2,6 +2,17 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.42
+
+### New Features
+
+- Add `Preview.is_active()` function for use in custom events and commands
+
+### Bug Fixes
+
+- Fix path issue on Windows when browsing drive roots
+
+
 ## 2.41
 
 ### New Features
