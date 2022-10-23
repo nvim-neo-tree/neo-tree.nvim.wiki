@@ -2,6 +2,23 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+## 2.43
+
+### New Features
+
+- Hide diagnostics and git_status when a directory is expanded (#573)
+- Fix nvim-window-picker buftype rules in readme (#570)
+
+
+### Bug Fixes
+
+- Choose correct split direction when Neo-tree is only window, fixes #576 (#577)
+- Use pcall correctly to fix 325 error, fixes #567
+- Handle 325 error when using window picker, fixes #567
+- Clickable filesystem source winbar component closes neo-tree immediately #565
+- Plain match "%" in command line completion
+
+
 ## 2.42
 
 ### New Features
