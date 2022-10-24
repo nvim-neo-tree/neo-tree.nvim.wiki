@@ -4,9 +4,15 @@ This is a place to share configuration recipes for functionality that others may
 
 ## Commands ##
 
-### Open `buffers` and `git status` tab
+### Switch between `filesystem`, `buffers` and `git_status`
 
 ```
+  window = {
+      ["e"] = function() vim.api.nvim_exec("Neotree focus filesystem left",true) end,
+      ["b"] = function() vim.api.nvim_exec("Neotree focus buffers left",true) end,
+      ["g"] = function() vim.api.nvim_exec("Neotree focus git_status left",true) end,
+    },
+  },
 ```
 
 ### Open with System Viewer
