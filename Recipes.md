@@ -4,6 +4,11 @@ This is a place to share configuration recipes for functionality that others may
 
 ## Commands ##
 
+### Open `buffers` and `git status` tab
+
+```
+```
+
 ### Open with System Viewer
 
 Thanks to [@wavded](https://github.com/wavded) for this recipe! This command will allow you to open a file or directory using the OS default viewer. This example is for macOS and Linux, but you should be able to adapt it to another OS easily:
