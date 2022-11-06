@@ -620,6 +620,10 @@ require("neo-tree").setup({
 ### Handle Rename or Move File Event
 If you want to take some custom action after a file has been renamed, you can handle the `"file_renamed"` in your config and add your code to the handler. The most obvious use for this would be to cleanup references to that file within your project.
 
+For a working example of how to do this with typescript, see: https://github.com/nvim-neo-tree/neo-tree.nvim/issues/308#issuecomment-1304765940
+
+Here is the general format to use to write your own handler:
+
 ```lua
 require("neo-tree").setup({
   events = {
