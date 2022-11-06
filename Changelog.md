@@ -2,6 +2,7 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 2.x
 
+**NOTE: Starting with version [2.44](https://github.com/nvim-neo-tree/neo-tree.nvim/releases/tag/2.44), I will be using automatically generated release notes and will no longer be maintaining this page separately. Please go to the [Releases](https://github.com/nvim-neo-tree/neo-tree.nvim/releases) page to see the changelog going forward.**
 ## 2.43
 
 ### New Features
