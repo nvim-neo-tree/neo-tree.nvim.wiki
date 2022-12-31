@@ -446,6 +446,7 @@ neotree.setup {
 ```
 </details>
 
+For alternate implementations, as well as commands for `]z`, `[z`, `zj`, and `zk`, see discussion [#368](https://github.com/nvim-neo-tree/neo-tree.nvim/discussions/368).
 
 ## Components
 
