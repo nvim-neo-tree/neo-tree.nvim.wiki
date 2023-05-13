@@ -3,10 +3,10 @@ Besides deleting the buffer, the vim's `:bd[delete]` commands also closes any wi
 
 This could sometimes be an unwanted behavior, especially when `close_if_last_window = true`, which means that `:bd` could quit neovim completely. However, as this is the intended behavior of `:bd`, we do not consider this a bug and do not plan to fix this. For users that want to prevent this behavior, there are several ways to do this:
 
-### No extra plugins:
+#### No extra plugins
 A common workaround to the default `:bd` is to use `:bp | bd #` instead. This first switches from the current buffer (let us call it `A`) to another buffer (we call it `B`), and then delete `A`.
 
-### Using plugins:
+#### Using plugins
 There are a several options to choose from, among those are:
 - The [vim-bbye](https://github.com/moll/vim-bbye) plugin introduces `:Bdelete` that is analogous to `:bp | bd#`, but with additional handlers for edge cases.
 - [vim-sayonara](https://github.com/mhinz/vim-sayonara) is a similar plugin to vim-bbye
