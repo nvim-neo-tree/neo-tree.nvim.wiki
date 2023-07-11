@@ -16,7 +16,24 @@ require('neo-tree').setup({
     },
   },
 })
+```
 
+Or add global mapping for toggling (LazyVim example):
+
+```lua
+    keys = {
+      {
+        "<leader>r",
+        function()
+          require("neo-tree.command").execute({
+            toggle = true,
+            source = "buffers",
+            position = "left",
+          })
+        end,
+        desc = "Buffers (root dir)",
+      },
+    },
 ```
 
 ### Open with System Viewer
