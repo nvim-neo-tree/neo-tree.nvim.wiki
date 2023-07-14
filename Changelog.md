@@ -1,5 +1,31 @@
 This page will summarize the changes between versions, starting with 2.0.
 
+# 3.0
+
+This is the next upcoming major version. It contains the following **Breaking Changes**:
+
+- Default icons now point to Nerd Fonts v3 symbols
+- The original user commands have been removed:
+  - NeoTreeClose
+  - NeoTreeFloat
+  - NeoTreeFocus
+  - NeoTreeShow
+  - NeoTreeReveal
+  - NeoTreeRevealInSplit
+  - NeoTreeShowInSplit
+  - NeoTreeFloatToggle
+  - NeoTreeFocusToggle
+  - NeoTreeShowToggle
+  - NeoTreeRevealToggle
+  - NeoTreeRevealInSplitToggle
+  - NeoTreeShowInSplitToggle
+  - NeoTreePasteConfig
+  - NeoTreeSetLogLevel
+  - NeoTreeLogs
+  Please use the newer `Neotree` command instead
+- Removed `close_floats_on_escape_key` option, replaced with `window.mappings` mapped to the `"cancel"` command
+
+
 # 2.x
 
 **NOTE: Starting with version [2.44](https://github.com/nvim-neo-tree/neo-tree.nvim/releases/tag/2.44), I will be using automatically generated release notes and will no longer be maintaining this page separately. Please go to the [Releases](https://github.com/nvim-neo-tree/neo-tree.nvim/releases) page to see the changelog going forward.**
