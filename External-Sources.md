@@ -4,3 +4,5 @@ External sources can be added by first installing the plugin, then referencing i
 [zk](https://github.com/prncss-xyz/neo-tree-zk.nvim): navigate folder-sorted queries from [zk-nvim](https://github.com/mickael-menu/zk-nvim).
 
 [neo-tree-diagnostics](https://github.com/mrbjarksen/neo-tree-diagnostics.nvim): Shows workspace diagnostics in a tree view.
+
+[netman.nvim](https://github.com/miversen33/netman.nvim#neo-tree): Neovim (Lua powered) Network Resource Manager. This is more than just a neo-tree extension but it also includes a source for neo-tree which can enable you to browse remote files.
