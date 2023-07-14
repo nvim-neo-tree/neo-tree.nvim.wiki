@@ -6,23 +6,23 @@ This is the next upcoming major version. It contains the following **Breaking Ch
 
 - Default icons now point to Nerd Fonts v3 symbols
 - The original user commands have been removed:
-  - NeoTreeClose
-  - NeoTreeFloat
-  - NeoTreeFocus
-  - NeoTreeShow
-  - NeoTreeReveal
-  - NeoTreeRevealInSplit
-  - NeoTreeShowInSplit
-  - NeoTreeFloatToggle
-  - NeoTreeFocusToggle
-  - NeoTreeShowToggle
-  - NeoTreeRevealToggle
-  - NeoTreeRevealInSplitToggle
-  - NeoTreeShowInSplitToggle
-  - NeoTreePasteConfig
-  - NeoTreeSetLogLevel
-  - NeoTreeLogs
-  Please use the newer `Neotree` command instead
+  - `NeoTreeClose`
+  - `NeoTreeFloat`
+  - `NeoTreeFocus`
+  - `NeoTreeShow`
+  - `NeoTreeReveal`
+  - `NeoTreeRevealInSplit`
+  - `NeoTreeShowInSplit`
+  - `NeoTreeFloatToggle`
+  - `NeoTreeFocusToggle`
+  - `NeoTreeShowToggle`
+  - `NeoTreeRevealToggle`
+  - `NeoTreeRevealInSplitToggle`
+  - `NeoTreeShowInSplitToggle`
+  - `NeoTreePasteConfig`
+  - `NeoTreeSetLogLevel`
+  - `NeoTreeLogs`
+  - Please use the newer `Neotree` command instead
 - Removed `close_floats_on_escape_key` option, replaced with `window.mappings` mapped to the `"cancel"` command
 
 
