@@ -52,7 +52,7 @@ require("neo-tree").setup({
       system_open = function(state)
         local node = state.tree:get_node()
         local path = node:get_id()
-        path = vim.fn.shellescape(path)
+        path = vim.fn.shellescape(path, 1)
         -- macOs: open file in default application in the background.
         vim.api.nvim_command("silent !open -g " .. path)
         -- Linux: open file in default application
