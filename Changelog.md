@@ -2,7 +2,7 @@ This page will summarize the changes between versions, starting with 2.0.
 
 # 3.0
 
-This is the next upcoming major version. It contains the following **Breaking Changes**:
+This is the latest major version. It contains the following **Breaking Changes** since 2.x:
 
 - Default icons now point to Nerd Fonts v3 symbols
 - The original user commands have been removed:
