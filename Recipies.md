@@ -1,0 +1,1 @@
+Oops, that page was spelled incorrectly! You probably wanted to go to the [Recipes page](./Recipes) instead.
