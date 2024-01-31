@@ -1,5 +1,7 @@
 External sources can be added by first installing the plugin, then referencing it in your config. Each source will have it's own setup instructions on its project page. Below is a listing of known external sources.
 
+[example](https://github.com/nvim-neo-tree/example-source): an example of how build a custom source for [Neo-tree](https://github.com/nvim-neo-tree/neo-tree.nvim) as an external plugin.
+
 
 [zk](https://github.com/prncss-xyz/neo-tree-zk.nvim): navigate folder-sorted queries from [zk-nvim](https://github.com/mickael-menu/zk-nvim).
 
