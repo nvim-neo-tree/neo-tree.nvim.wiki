@@ -812,3 +812,26 @@ If you want to change the logic for where to open a file when using the built-in
   },
 })
 ```
+
+### Hide Cursor in Neo-tree Window
+
+This recipe will hide the cursor completely so you only see the full line highlight.
+
+``` lua
+"neo-tree").setup({
+  event_handlers = {
+--   {
+--     event = "neo_tree_buffer_enter",
+--     handler = function()
+--       vim.cmd("highlight! Cursor blend=100")
+--     end,
+--   },
+--   {
+--     event = "neo_tree_buffer_leave",
+--     handler = function()
+--       vim.cmd("highlight! Cursor guibg=#5f87af blend=0")
+--     end,
+--   },
+  },
+})
+```
