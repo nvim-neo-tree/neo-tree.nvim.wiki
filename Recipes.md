@@ -840,6 +840,8 @@ This recipe will hide the cursor completely so you only see the full line highli
 
 Thanks to the fact that the same decorations can be used for winbar and tabline (what plugins like bufferline.nvim uses to display the buffers on the top line), we can merge neo-tree's source selector into those plugins it they support a `raw`-like field.
 
+See https://github.com/nvim-neo-tree/neo-tree.nvim/issues/1368 for more details.
+
 ![image](https://github.com/nvim-neo-tree/neo-tree.nvim/assets/41065736/6821026b-02e8-4c31-bd51-62226da423e1)
 
 ```lua
