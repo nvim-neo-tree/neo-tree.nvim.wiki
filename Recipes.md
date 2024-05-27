@@ -48,26 +48,26 @@ require("neo-tree").setup({
         ["o"] = "system_open",
       },
     },
-    commands = {
-      system_open = function(state)
-        local node = state.tree:get_node()
-        local path = node:get_id()
-        -- macOs: open file in default application in the background.
-        vim.fn.jobstart({ "xdg-open", "-g", path }, { detach = true })
-        -- Linux: open file in default application
-        vim.fn.jobstart({ "xdg-open", path }, { detach = true })
+  },
+  commands = {
+    system_open = function(state)
+      local node = state.tree:get_node()
+      local path = node:get_id()
+      -- macOs: open file in default application in the background.
+      vim.fn.jobstart({ "xdg-open", "-g", path }, { detach = true })
+      -- Linux: open file in default application
+      vim.fn.jobstart({ "xdg-open", path }, { detach = true })
 
-	-- Windows: Without removing the file from the path, it opens in code.exe instead of explorer.exe
-	local p
-	local lastSlashIndex = path:match("^.+()\\[^\\]*$") -- Match the last slash and everything before it
-	if lastSlashIndex then
-		p = path:sub(1, lastSlashIndex - 1) -- Extract substring before the last slash
-	else
-		p = path -- If no slash found, return original path
-        end
-	vim.cmd("silent !start explorer " .. p)
-      end,
-    },
+  -- Windows: Without removing the file from the path, it opens in code.exe instead of explorer.exe
+  local p
+  local lastSlashIndex = path:match("^.+()\\[^\\]*$") -- Match the last slash and everything before it
+  if lastSlashIndex then
+  	p = path:sub(1, lastSlashIndex - 1) -- Extract substring before the last slash
+  else
+  	p = path -- If no slash found, return original path
+      end
+  vim.cmd("silent !start explorer " .. p)
+    end,
   },
 })
 ``` 
@@ -76,30 +76,30 @@ require("neo-tree").setup({
 Sometimes you may want to add a filter and leave that way because the filter captures the files you want to work on now. Other times you may just be using the filter as a quick way to find a file you want to open. In the latter case, you may want to clear the search when you open that file. This custom command offers that choice:
 
 ```lua
-      require("neo-tree").setup({
-        popup_border_style = "NC",
-        filesystem = {
-          window = {
-            mappings = {
-              ["o"] = "open_and_clear_filter"
-            },
-          },
-          commands = {
-            open_and_clear_filter = function (state)
-              local node = state.tree:get_node()
-              if node and node.type == "file" then
-                local file_path = node:get_id()
-                -- reuse built-in commands to open and clear filter
-                local cmds = require("neo-tree.sources.filesystem.commands")
-                cmds.open(state)
-                cmds.clear_filter(state)
-                -- reveal the selected file without focusing the tree
-                require("neo-tree.sources.filesystem").navigate(state, state.path, file_path)
-              end
-            end,
-          }
-        }
-      })
+require("neo-tree").setup({
+  popup_border_style = "NC",
+  filesystem = {
+    window = {
+      mappings = {
+        ["o"] = "open_and_clear_filter"
+      },
+    },
+  },
+  commands = {
+    open_and_clear_filter = function (state)
+      local node = state.tree:get_node()
+      if node and node.type == "file" then
+        local file_path = node:get_id()
+        -- reuse built-in commands to open and clear filter
+        local cmds = require("neo-tree.sources.filesystem.commands")
+        cmds.open(state)
+        cmds.clear_filter(state)
+        -- reveal the selected file without focusing the tree
+        require("neo-tree.sources.filesystem").navigate(state, state.path, file_path)
+      end
+    end,
+  }
+})
 ```
 
 ### Run Command
@@ -114,13 +114,13 @@ require("neo-tree").setup({
         ["i"] = "run_command",
       },
     },
-    commands = {
-      run_command = function(state)
-        local node = state.tree:get_node()
-        local path = node:get_id()
-        vim.api.nvim_input(": " .. path .. "<Home>")
-      end,
-    },
+  },
+  commands = {
+    run_command = function(state)
+      local node = state.tree:get_node()
+      local path = node:get_id()
+      vim.api.nvim_input(": " .. path .. "<Home>")
+    end,
   },
 })
 ``` 
@@ -159,18 +159,18 @@ require("neo-tree").setup({
         ["tg"] = "telescope_grep",
       },
     },
-    commands = {
-      telescope_find = function(state)
-        local node = state.tree:get_node()
-        local path = node:get_id()
-        require('telescope.builtin').find_files(getTelescopeOpts(state, path))
-      end,
-      telescope_grep = function(state)
-        local node = state.tree:get_node()
-        local path = node:get_id()
-        require('telescope.builtin').live_grep(getTelescopeOpts(state, path))
-      end,
-    },
+  },
+  commands = {
+    telescope_find = function(state)
+      local node = state.tree:get_node()
+      local path = node:get_id()
+      require('telescope.builtin').find_files(getTelescopeOpts(state, path))
+    end,
+    telescope_grep = function(state)
+      local node = state.tree:get_node()
+      local path = node:get_id()
+      require('telescope.builtin').live_grep(getTelescopeOpts(state, path))
+    end,
   },
 })
 ```
@@ -892,3 +892,4 @@ end
       },
 -- end
 ```
+
