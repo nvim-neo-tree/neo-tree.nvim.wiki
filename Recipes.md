@@ -697,8 +697,8 @@ This example uses the `file_open` event to close the Neo-tree window when a file
         event_handlers = {
 
           {
-            event = "file_opened",
-            handler = function(file_path)
+            event = "file_open_requested",
+            handler = function()
               -- auto close
               -- vimc.cmd("Neotree close")
               -- OR
