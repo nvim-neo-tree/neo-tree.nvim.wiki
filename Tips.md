@@ -95,6 +95,7 @@ vim.api.nvim_create_autocmd('BufNewFile', {
           require'netman'.read(f)
         end, 0)
         vim.api.nvim_clear_autocmds{group = 'NetmanInit'}
+        break
       end
     end
   end
