@@ -797,7 +797,7 @@ Here is the general format to use to write your own handler:
 
 ```lua
 require("neo-tree").setup({
-  events = {
+  event_handlers = {
     {
       event = "file_renamed",
       handler = function(args)
@@ -823,7 +823,7 @@ If you want to change the logic for where to open a file when using the built-in
 **NOTE:** If you do open the file successfully, you must return `{ handled = true }` to prevent the next handler from opening the file again. If there are situations where you **do** want to pass it back to the built-in logic to be handled, return `{ handled = false }`.
 
 ```lua
-"neo-tree").setup({
+require("neo-tree").setup({
   event_handlers = {
     {
       event = "file_open_requested",
@@ -881,7 +881,7 @@ If you want to change the logic for where to open a file when using the built-in
 This recipe will hide the cursor completely so you only see the full line highlight.
 
 ``` lua
-"neo-tree").setup({
+require("neo-tree").setup({
   event_handlers = {
     {
       event = "neo_tree_buffer_enter",
