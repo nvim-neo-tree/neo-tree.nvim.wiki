@@ -703,7 +703,7 @@ require("neo-tree").setup({
 
 ### Auto Close on Open File
 
-This example uses the `file_open` event to close the Neo-tree window when a file is opened. This applies to all windows and all sources at once.
+This example uses the `file_open` event to close the Neo-tree window when a file is opened through Neo-tree. This applies to all windows and all sources at once.
 
 ```lua
       require("neo-tree").setup({
