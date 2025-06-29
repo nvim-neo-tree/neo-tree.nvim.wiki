@@ -8,3 +8,5 @@ External sources can be added by first installing the plugin, then referencing i
 [neo-tree-diagnostics](https://github.com/mrbjarksen/neo-tree-diagnostics.nvim): Shows workspace diagnostics in a tree view.
 
 [netman.nvim](https://github.com/miversen33/netman.nvim#neo-tree): Neovim (Lua powered) Network Resource Manager. This is more than just a neo-tree extension but it also includes a source for neo-tree which can enable you to browse remote files.
+
+[neo-tree-tests-source](https://github.com/TimCreasman/neo-tree-tests-source.nvim/tree/1.0.0): Neotest results viewer within neo-tree. You can run and visualize all the tests across your project. 
